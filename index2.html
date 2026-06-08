@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Bio Editor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="css/profile-editor.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="profile-editor">
+
+    <!-- Profile Sidebar -->
+    <aside class="profile-sidebar">
+
+      <div class="profile-sidebar__image">
+        <img
+          src="images/MD_image.jpeg"
+          alt="MD/CEO"
+        >
+      </div>
+
+      <h2 class="profile-sidebar__name">
+        Managing Director/CEO
+      </h2>
+      <p>Joseph Onyeabor</p>
+
+        <img src="images/microbiz_logo.png" alt="MicroBiz Logo" class="sidebar-logo">
+
+    </aside>
+
+    <!-- Editor Content -->
+    <section class="editor-layout">
+
+      <header class="editor-header">
+
+        <h1 class="editor-header__title">
+          New Month Message
+        </h1>
+
+        <button
+          type="button"
+          id="toggleHtmlBtn"
+          class="btn btn--dark"
+        >
+          HTML View
+        </button>
+
+      </header>
+
+      <!-- Toolbar -->
+      <div class="editor-toolbar">
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="bold"
+          aria-label="Bold"
+        >
+          <strong>B</strong>
+        </button>
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="italic"
+          aria-label="Italic"
+        >
+          <em>I</em>
+        </button>
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="underline"
+          aria-label="Underline"
+        >
+          <u>U</u>
+        </button>
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="insertUnorderedList"
+        >
+          List
+        </button>
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="formatBlock"
+          data-value="h1"
+        >
+          H1
+        </button>
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="formatBlock"
+          data-value="h2"
+        >
+          H2
+        </button>
+
+        <button
+          type="button"
+          class="toolbar-btn"
+          data-command="formatBlock"
+          data-value="p"
+        >
+          P
+        </button>
+
+      </div>
+
+      <!-- Editor Area -->
+      <div class="editor-wrapper">
+
+        <div
+          id="editor"
+          class="editor-content"
+          contenteditable="true"
+        >
+          <h1>Profile Bio</h1>
+          <p>Write something about yourself...</p>
+        </div>
+
+        <textarea
+          id="htmlEditor"
+          class="editor-html"
+        ></textarea>
+
+        <div
+          id="preview"
+          class="editor-preview"
+        ></div>
+
+      </div>
+
+      <div class="editor-actions">
+
+        <button
+          type="button"
+          id="submitBtn"
+          class="btn btn--primary"
+        >
+          Submit Profile
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="js/profile-editor.js"></script>
+
+</body>
+</html>
